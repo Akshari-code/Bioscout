@@ -152,7 +152,7 @@ if active_dna:
                 if "," in line:
                     parts = line.split(",")
                     try:
-                        parsed_variants.append((int(parts.strip()), parts.strip().upper()))
+                        parsed_variants.append((int(parts[0].strip()), parts[1].strip().upper()))
                     except ValueError:
                         st.warning(f"Skipped invalid line: `{line}`")
 
