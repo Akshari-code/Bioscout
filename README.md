@@ -1,4 +1,6 @@
 # BioScout: Automated Gene & Mutation Impact Analyzer
+**Live Demo** 
+[bioscout-x8ccf4zdyvm66dsl66p4q4.streamlit.app](https://bioscout-x8ccf4zdyvm66dsl66p4q4.streamlit.app/)
 
 **BioScout** is an interactive bioinformatics web dashboard built with Python, Biopython, and Streamlit. It allows researchers and students to fetch live coding sequences from NCBI or upload local FASTA files to evaluate sequence composition, simulate point mutations, scan batch variants, discover 6-frame ORFs, and run pairwise sequence alignments.
 
